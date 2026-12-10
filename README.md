@@ -1,4 +1,4 @@
-# Daughters and on-field behaviour of professional footballers
+# The Daughter effect: How personal life events influence professional performance
 
 STAT 5200 final project. Among fathers playing in the Big-5 European men's
 leagues, do players whose first child is a daughter change their behaviour on
